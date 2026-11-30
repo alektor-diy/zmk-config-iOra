@@ -18,10 +18,6 @@ manifest:
     - name: zmk-feature-non-lipo-battery-management
       remote: sekigon-gonnoc
       revision: 43fa56fb7d1e065393e926b6caa0ea02cb86eca7
-    - name: zmk-satellite
-      url: https://github.com/alektor-diy/zmk-satellite
-      revision: main
-      path: modules/zmk-satellite
     - name: zmk-dynamic-keymapper
       url: https://github.com/alektor-diy/zmk-dynamic-keymapper
       revision: main
